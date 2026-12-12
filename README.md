@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Senior at UCLA studying Linguistics and Computer Science - Prev intern @AWS. 7x hackathon winner. 
+Senior at UCLA studying Linguistics and Computer Science - Prev intern @AWS. 7x hackathon winner. Hackathon projects: https://devpost.com/YGao2005
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yang-gao-65ba61179) 
