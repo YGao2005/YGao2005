@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Senior at UCLA studying Linguistics and Computer Science - Prev intern @AWS. 7x hackathon winner. 
+Graduated UCLA studying Linguistics and Computer Science - Prev 2x intern @AWS. 7x hackathon winner. 
 
 Hackathon projects: https://devpost.com/YGao2005
 
